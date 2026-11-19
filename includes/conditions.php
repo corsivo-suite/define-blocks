@@ -200,6 +200,10 @@ function defb_condition_to_boolean( mixed $value ): bool {
 }
 
 function defb_condition_array_contains( array $values, mixed $expected ): bool {
+	if ( ! array_is_list( $values ) ) {
+		return false;
+	}
+
 	foreach ( $values as $value ) {
 		if ( defb_condition_values_equal( $value, $expected ) ) {
 			return true;

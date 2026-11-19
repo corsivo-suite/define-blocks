@@ -190,6 +190,17 @@ test_case( 'condition comparisons match JavaScript coercion for missing null and
 	expect_same( true, defb_evaluate_condition( '!!amount', [ 'amount' => '0' ] ) );
 } );
 
+test_case( 'membership conditions distinguish lists from object fields', static function (): void {
+	foreach ( [ '7 in items', 'items contains 7', 'items.includes(7)' ] as $condition ) {
+		expect_same( false, defb_evaluate_condition( $condition, [ 'items' => [ 'id' => 7 ] ] ) );
+		expect_same( true, defb_evaluate_condition( $condition, [ 'items' => [ 7 ] ] ) );
+	}
+
+	$values = [ 'selected' => 7 ];
+	expect_same( false, defb_evaluate_condition( [ 'selected' => [ 'operator' => 'in', 'value' => [ 'id' => 7 ] ] ], $values ) );
+	expect_same( true, defb_evaluate_condition( [ 'selected' => [ 'operator' => 'in', 'value' => [ 7 ] ] ], $values ) );
+} );
+
 test_case( 'condition relational operators use lexical strings and numeric mixed operands', static function (): void {
 	foreach ( [
 		[ [ 'left' => '10', 'right' => '2' ], true ],
