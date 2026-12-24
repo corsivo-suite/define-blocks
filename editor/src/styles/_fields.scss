@@ -28,14 +28,25 @@
 .defb-block .components-toggle-control__label {
 
 	@include m.label;
-	color: t.$text-muted;
+	color: var(--defb-label-muted);
 	margin-bottom: 4px;
 }
 
 .defb-block .components-base-control__help {
 	font-size: 12px;
-	color: t.$text-muted;
+	color: var(--defb-label-muted);
 	margin-top: 4px;
+}
+
+.defb-block.has-background {
+
+	.components-input-base {
+		color: inherit;
+	}
+
+	.components-input-control__container {
+		color: t.$text;
+	}
 }
 
 .defb-block .defb-field--error {
@@ -84,5 +95,5 @@
 	border-bottom: 1px solid t.$border;
 
 	@include m.label;
-	color: t.$text-muted;
+	color: var(--defb-label-muted);
 }

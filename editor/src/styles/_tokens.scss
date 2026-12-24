@@ -17,7 +17,16 @@ $transition: 120ms ease;
 	--defb-surface-alt: #{$surface-alt};
 	--defb-text: #{$text};
 	--defb-text-muted: #{$text-muted};
+	--defb-label: #{$text};
+	--defb-label-muted: #{$text-muted};
+	--defb-label-selected: #{$accent};
 	--defb-radius: #{$radius};
 	--defb-error: #{$error};
 	--defb-transition: #{$transition};
+
+	&.has-background.has-text-color {
+		--defb-label: currentcolor;
+		--defb-label-muted: color-mix(in srgb, currentcolor 80%, transparent);
+		--defb-label-selected: currentcolor;
+	}
 }

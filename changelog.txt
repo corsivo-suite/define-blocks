@@ -2,6 +2,7 @@
 * Bordo, padding e altezza minima del campo richtext non si applicano più ai blocchi annidati in InnerBlocks: i pulsanti nativi conservano nell'editor lo stile del tema.
 * Dentro un blocco nativo con colore di sfondo il modulo del blocco ha nell'editor uno sfondo proprio, così etichette e campi restano leggibili anche su gruppi e colonne scuri. Fuori da questi il modulo resta trasparente come prima. Il selettore ha specificità nulla e cede a qualunque sfondo impostato dal blocco o dal tema.
 * I test PHP sui contratti nativi caricano anche `WP_HTML_Span` e `WP_Block_Processor`, richiesti dalle versioni recenti di WordPress. Senza, 10 contratti su 18 fallivano prima di arrivare al plugin.
+* Quando un blocco ha sia un colore di sfondo sia un colore del testo, titolo, etichette e descrizioni dei campi prendono nell'editor il colore del testo. Prima erano sempre grigi e su uno sfondo scuro non si leggevano. Il testo scritto dentro i campi non cambia. Un tema può decidere questi colori con le variabili `--defb-label`, `--defb-label-muted` e `--defb-label-selected`.
 * Nel campo `gallery` le immagini trasparenti, come i loghi, si vedono intere e su un fondo chiaro o scuro scelto in automatico in base ai loro colori. Prima un logo bianco sembrava un riquadro vuoto. Foto e valori salvati non cambiano.
 * Kit amministrativo aggiornato alla 1.1.0 e build rigenerata per intero: la 0.1.0 di `@corsivo-suite/wp-admin-maps` non è più nel registro privato.
 

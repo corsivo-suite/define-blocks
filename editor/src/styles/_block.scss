@@ -33,22 +33,22 @@ $wp-font-stack: -apple-system, "BlinkMacSystemFont", "Segoe UI", "Roboto", "Oxyg
 	margin-bottom: 12px;
 
 	@include m.label;
-	color: t.$text;
+	color: var(--defb-label);
 	user-select: none;
 
 	svg,
 	.dashicon {
 		width: 18px;
 		height: 18px;
-		fill: t.$text;
+		fill: var(--defb-label);
 	}
 
 	.defb-block.is-selected & {
-		color: t.$accent;
+		color: var(--defb-label-selected);
 
 		svg,
 		.dashicon {
-			fill: t.$accent;
+			fill: var(--defb-label-selected);
 		}
 	}
 }
