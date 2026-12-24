@@ -16,12 +16,14 @@
     "@wordpress/scripts": "^30.0.0"
   },
   "dependencies": {
-    "@corsivo-suite/wp-admin-maps": "0.1.0",
-    "@corsivo-suite/wp-admin-ui": "0.1.0",
+    "@corsivo-suite/wp-admin-maps": "1.1.0",
+    "@corsivo-suite/wp-admin-ui": "1.1.0",
     "@wordpress/components": "39.0.0",
     "@wordpress/element": "8.2.0",
     "@wordpress/icons": "15.4.0",
-    "@wordpress/i18n": "6.26.0"
+    "@wordpress/i18n": "6.26.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
   },
   "overrides": {
     "typescript": "5.3.3"
