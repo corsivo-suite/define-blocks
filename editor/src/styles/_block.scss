@@ -22,6 +22,10 @@ $wp-font-stack: -apple-system, "BlinkMacSystemFont", "Segoe UI", "Roboto", "Oxyg
 	}
 }
 
+:where(.has-background .defb-block) {
+	background: t.$surface;
+}
+
 .defb-block__header {
 	display: flex;
 	align-items: center;

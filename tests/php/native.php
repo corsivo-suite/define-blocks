@@ -8,6 +8,12 @@ if ( ! is_file( $wordpress_root . '/wp-includes/blocks.php' ) ) {
 	fwrite( STDERR, "Set DEFB_WP_ROOT to a WordPress checkout to run native block contracts. No database is loaded.\n" );
 	exit( 1 );
 }
+foreach ( [ 'html-api/class-wp-html-span', 'class-wp-block-processor' ] as $optional_file ) {
+	$optional_path = $wordpress_root . '/wp-includes/' . $optional_file . '.php';
+	if ( is_readable( $optional_path ) ) {
+		require $optional_path;
+	}
+}
 foreach ( [ 'class-wp-block-type', 'class-wp-block-type-registry', 'class-wp-block', 'class-wp-block-list', 'class-wp-block-supports', 'class-wp-block-parser', 'blocks' ] as $file ) {
 	require $wordpress_root . '/wp-includes/' . $file . '.php';
 }

@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-24 — Non rilasciato: Sfondo dei blocchi nell'editor
+
+### Richiesta
+Usare i blocchi Define Blocks dentro gruppi nativi con sfondo colorato, vedendo nell'editor i colori reali.
+
+### Modifiche effettuate
+- `editor/src/styles/_block.scss`: sfondo `$surface` sul modulo del blocco quando sta dentro un blocco nativo con colore di sfondo. Il plugin imponeva già il testo scuro ma non lo sfondo, quindi su un gruppo scuro etichette e campi non si leggevano. Fuori da quei gruppi il modulo resta trasparente, perché alcuni temi colorano l'intera area dell'editor e adattano solo il testo. Il selettore `:where(.has-background .defb-block)` ha specificità nulla, così vince qualunque sfondo impostato dal blocco o dal tema.
+- `editor/build/index.css`, `editor/build/index-rtl.css`: stessa regola riportata a mano nella build, per il motivo descritto nella voce successiva.
+- `tests/php/native.php`: caricati anche `WP_HTML_Span` e `WP_Block_Processor`, se presenti. Le versioni recenti di WordPress li richiedono e senza di loro 10 contratti su 18 di `registration.php` fallivano prima di arrivare al plugin.
+
+### Note
+I blocchi nativi annidati che ricevono dal gruppo un colore di testo chiaro scelto a mano vanno controllati: il modulo ora è bianco anche dietro di loro.
+
+---
+
 ## 2026-12-24 — Non rilasciato: Stile dei campi richtext nei blocchi annidati
 
 ### Richiesta
