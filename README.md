@@ -63,7 +63,7 @@ Drop `define-blocks` into `/wp-content/plugins/`, activate, call `define_block_t
 
 Call it on the `init` hook (or earlier). Registrations are collected at `init` priority 99, so a block registered after that point is ignored.
 
-The distributed plugin is self-contained and loads only `editor/build`. Its editor source uses the private `@corsivo-suite/wp-admin-ui` and `@corsivo-suite/wp-admin-maps` packages at the exact `0.1.0` version.
+The distributed plugin is self-contained and loads only `editor/build`. Its editor source uses the private `@corsivo-suite/wp-admin-ui` and `@corsivo-suite/wp-admin-maps` packages at the exact `1.1.0` version.
 
 ## `define_block_type()` reference
 
@@ -252,7 +252,7 @@ If all fields go in the content area, skip the scope wrapper:
 |------|---------|------------|
 | `media` | `image`, `img`, `picture` | Image picker |
 | `file` | -- | File upload |
-| `gallery` | -- | Multiple images |
+| `gallery` | -- | Multiple images. Transparent artwork is shown whole, on the light or dark ground that keeps it visible |
 | `video` | -- | Video picker |
 
 ### Data

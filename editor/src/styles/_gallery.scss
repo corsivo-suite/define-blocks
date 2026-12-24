@@ -1,0 +1,16 @@
+@use "tokens" as t;
+
+.defb-gallery-image.defb-gallery-image--on-light,
+.defb-gallery-image.defb-gallery-image--on-dark {
+	box-sizing: border-box;
+	padding: 40px 16px;
+	object-fit: contain;
+}
+
+.defb-gallery-image.defb-gallery-image--on-light {
+	background: t.$surface;
+}
+
+.defb-gallery-image.defb-gallery-image--on-dark {
+	background: t.$text;
+}

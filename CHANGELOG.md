@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-12-24 — Non rilasciato: Fondo automatico nella galleria e kit 1.1.0
+
+### Richiesta
+Riconoscere i loghi nel campo `gallery`: quelli bianchi comparivano come riquadri vuoti.
+
+### Modifiche effettuate
+- `editor/src/fields/adapters/image-ground.js`: legge un campione dell'immagine già caricata. Se è trasparente sceglie tra fondo chiaro e scuro quello su cui sparisce meno disegno, a parità quello chiaro. Una tinta solo tenue pesa molto meno di una invisibile, così un simbolo giallo pieno non fa sparire il nome scuro che lo accompagna. Se è opaca, o se il browser non lascia leggere i pixel, non cambia nulla.
+- `editor/src/fields/adapters/GalleryImage.jsx`, `editor/src/fields/adapters/GalleryField.jsx`, `editor/src/styles/_gallery.scss`: le immagini trasparenti si vedono intere sul fondo scelto, invece che ritagliate per riempire il riquadro. Le foto restano come prima. Il valore salvato non cambia.
+- `editor/src/fields/adapters/image-ground.test.js`, `editor/src/fields/adapters/GalleryImage.test.jsx`: nove prove su colori, simbolo con scritta, trasparenza, bordi sfumati, foto, lettura dei pixel e cambio del file.
+- `editor/package.json`, `editor/package-lock.json`: `@corsivo-suite/wp-admin-ui` e `@corsivo-suite/wp-admin-maps` dalla `0.1.0` alla `1.1.0`. La `0.1.0` di `wp-admin-maps` non è più nel registro privato e bloccava installazione e build. React e React DOM fissati alla `18.3.1`, già presente nel lock e richiesta dal kit.
+- `editor/build`: rigenerata per intero, quindi le due voci successive non richiedono più ritocchi a mano.
+- `README.md`: aggiornati la versione del kit e il campo `gallery`.
+
+### Note
+Con il solo passaggio al kit 1.1.0 il JavaScript compilato è identico al precedente, e nel CSS si aggiungono le regole di `admin-workspace`, che il plugin non usa. `npm ci` verificato in simulazione per Windows e Linux. Il campo è stato provato nell'editor con undici loghi SVG e con immagini chiare, scure, colorate, opache e mancanti, anche dopo il riordino.
+
+---
+
 ## 2026-12-24 — Non rilasciato: Sfondo dei blocchi nell'editor
 
 ### Richiesta
