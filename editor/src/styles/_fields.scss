@@ -62,7 +62,7 @@
 		}
 	}
 
-	div[role="textbox"] {
+	.components-base-control__field > div[role="textbox"] {
 		border-color: t.$error !important;
 
 		&:focus {

@@ -1,3 +1,7 @@
+= Non rilasciato — 24/12/2026 =
+* Bordo, padding e altezza minima del campo richtext non si applicano più ai blocchi annidati in InnerBlocks: i pulsanti nativi conservano nell'editor lo stile del tema.
+* Build CSS aggiornata a mano nei soli quattro selettori interessati, perché `@corsivo-suite/wp-admin-maps` 0.1.0 non è più disponibile nel registro privato.
+
 = Non rilasciato — 11/10/2026 =
 * Conservate le modifiche concorrenti dei repeater durante il reverse geocoding, anche dopo riordinamenti; ignorate le righe rimosse.
 * Allineate le condizioni numeriche PHP ed editor per valori assenti, nulli e vuoti.

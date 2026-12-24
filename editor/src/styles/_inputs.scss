@@ -34,7 +34,7 @@
 		}
 	}
 
-	div[role="textbox"] {
+	.components-base-control__field > div[role="textbox"] {
 		border: 1px solid t.$border-input;
 		border-radius: t.$radius;
 		padding: 10px 12px;

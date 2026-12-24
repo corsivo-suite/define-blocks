@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-24 — Non rilasciato: Stile dei campi richtext nei blocchi annidati
+
+### Richiesta
+Mostrare nell'editor i pulsanti nativi con lo stesso aspetto del sito anche quando stanno dentro un blocco Define Blocks.
+
+### Modifiche effettuate
+- `editor/src/styles/_inputs.scss`, `editor/src/styles/_fields.scss`: bordo, padding e altezza minima di 120 px applicati al solo campo richtext del plugin. Prima valevano per ogni `div[role="textbox"]` e quindi anche per il testo dei pulsanti inseriti in InnerBlocks.
+- `editor/build/index.css`, `editor/build/index-rtl.css`: stessi quattro selettori riportati a mano nella build.
+
+### Note
+La build completa non è riproducibile al momento: `@corsivo-suite/wp-admin-maps` 0.1.0, richiesto da `package-lock.json`, non è più nel registro privato, che pubblica solo 1.0.0 e 1.1.0. Le regole riportate nella build sono state confrontate con il sorgente compilato con Sass. Verificati nel browser i pulsanti annidati e i campi richtext.
+
+---
+
 ## 2026-10-11 — Non rilasciato: Correzioni della review
 
 ### Richiesta
