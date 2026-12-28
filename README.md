@@ -2,6 +2,8 @@
 
 Custom Gutenberg blocks from PHP. You write a schema, the plugin builds the editor UI.
 
+Originally developed as QZR Dynamic Blocks at [QZR Studio](https://qzrstudio.com). Released as open source with permission from QZR Studio.
+
 ![Schema to editor UI](https://defineblocks.dev/assets/screenshot-1.png)
 *Each field in the PHP schema maps to a field in the block editor.*
 
