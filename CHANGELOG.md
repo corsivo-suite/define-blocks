@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-28 — Versione 1.2.0
+
+- Riunite in una release le modifiche dal 2026-09-05 al 2026-12-24, descritte nelle voci seguenti ancora indicate come «Non rilasciato» o «In sviluppo».
+- `includes/conditions.php`, `tests/php/values.php`: registrata qui la correzione del 2026-11-19 sulle condizioni di appartenenza, che in PHP accettano solo liste come già fa l'editor.
+- Allineati alla versione `1.2.0` header, costante, `editor/package.json`, `editor/package-lock.json` e cataloghi delle traduzioni.
+
+---
+
 ## 2026-12-24 — Non rilasciato: Fondo automatico nella galleria e kit 1.1.0
 
 ### Richiesta

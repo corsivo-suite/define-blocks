@@ -3,7 +3,7 @@
  * Plugin Name:       Define Blocks
  * Plugin URI:        https://github.com/corsivo-suite/define-blocks
  * Description:       Define native blocks with pure PHP.
- * Version:           1.1.0
+ * Version:           1.2.0
  * Update URI:        https://www.corsivo.dev/plugins/define-blocks
  * Requires at least: 6.6
  * Requires PHP:      8.1

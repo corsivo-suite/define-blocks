@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Define Blocks 1.1.0\n"
+"Project-Id-Version: Define Blocks 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/define-blocks\n"
 "Last-Translator: Salvatore Corsi <info@salvatorecorsi.com>\n"
 "Language-Team: Italian\n"
